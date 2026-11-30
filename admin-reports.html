@@ -13,8 +13,8 @@
   <style>
     body.admin-reports-page{min-height:100vh;background:#f6f4ed;color:var(--ink)}
     .reports-header{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:22px 6.1%;background:var(--paper);border-bottom:1px solid var(--line)}
-    .reports-brand{display:flex;align-items:center;gap:11px}.reports-brand-mark{display:grid;place-items:center;width:42px;height:42px;border:1px solid #c4c9ba;border-radius:50%;color:var(--green)}
-    .reports-brand-mark svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
+    .reports-brand{display:flex;align-items:center;gap:11px}.reports-brand-mark{position:relative;display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;font:36px/1 var(--serif);color:var(--green)}
+    .reports-brand-mark img{width:44px;height:44px;object-fit:contain}.reports-brand-mark span{position:absolute;top:0;right:-5px;color:var(--orange);font:10px var(--sans)}
     .reports-brand-copy{display:grid;gap:3px}.reports-brand-copy strong{font:600 17px var(--serif);color:var(--green)}.reports-brand-copy small{font-size:8px;letter-spacing:.18em;color:var(--muted)}
     .reports-header-actions{display:flex;align-items:center;gap:18px}.reports-header-actions a,.reports-header-actions button{border:0;background:none;color:var(--green);font-size:11px;font-weight:600;text-decoration:none;cursor:pointer}
     .reports-main{width:min(1180px,90%);margin:0 auto;padding:52px 0 80px}.reports-title{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:28px}
@@ -35,8 +35,8 @@
 <body class="admin-reports-page">
   <header class="reports-header">
     <a class="reports-brand" href="index.html" aria-label="Back to Aurum Kangra Tea admin">
-      <span class="reports-brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20V9"/><path d="M12 15C7 15 4.5 12.5 5 8c4.5-.5 7 2 7 7Z"/><path d="M12 12c0-4.5 2.5-7 7-7 .5 4.5-2 7-7 7Z"/></svg></span>
-      <span class="reports-brand-copy"><strong>Aurum Kangra Tea</strong><small>STORE REPORTS</small></span>
+      <span class="reports-brand-mark" id="reports-brand-mark" aria-hidden="true">J<span>✳</span></span>
+      <span class="reports-brand-copy"><strong id="reports-business-name">Aurum Kangra Tea</strong><small>STORE REPORTS</small></span>
     </a>
     <div class="reports-header-actions"><a href="index.html">← Store admin</a><button id="report-sign-out" type="button" hidden>Sign out</button></div>
   </header>
@@ -57,6 +57,9 @@
       <p class="reports-footer">Visitor totals estimate unique browsers using a first-party browser ID; the same person may appear more than once across devices or after clearing storage. Guest orders are included in order reports.</p>
     </section>
   </main>
+  <script>
+    (function(){try{const brand=JSON.parse(localStorage.getItem('aurum-brand-cache-v1')||'null');if(!brand)return;const mark=document.getElementById('reports-brand-mark');if(brand.logoUrl){const image=document.createElement('img');image.src=brand.logoUrl;image.alt=(brand.businessName||'Aurum Kangra Tea')+' logo';mark.replaceChildren(image)}else{mark.textContent=brand.logoText||'J';const flower=document.createElement('span');flower.textContent='✳';mark.append(flower)}if(brand.businessName)document.getElementById('reports-business-name').textContent=brand.businessName}catch{}})();
+  </script>
   <script type="module" src="admin-reports.js"></script>
 </body>
 </html>
