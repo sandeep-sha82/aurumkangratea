@@ -1,4 +1,4 @@
-# Juniper & Bloom storefront
+# Aurum Kangra Tea storefront
 
 A responsive tea and coffee storefront inspired by Palampur and the Kangra Valley. The public page works immediately with sample content. Connecting Supabase enables the admin panel to manage products, banners, and the displayed business name.
 
