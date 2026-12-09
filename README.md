@@ -43,3 +43,4 @@ The admin panel's “Below products” tab edits the garden/story section title,
 ## Contact and social links
 
 The admin Brand tab now manages the contact email and optional Facebook and Instagram URLs. The email updates the contact link and mail order requests; social links appear in the footer when supplied. Run the updated `supabase-schema.sql` to add these settings to an existing project.
+# aurumkangratea
