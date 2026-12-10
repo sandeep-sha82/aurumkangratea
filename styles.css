@@ -47,3 +47,13 @@
 .origin-copy{padding:26px clamp(30px,6vw,82px)}
 .origin h2{font-size:clamp(32px,3.5vw,45px)}
 @media(max-width:760px){.hero{height:min(52vh,390px);min-height:300px;max-height:390px}.origin{grid-template-rows:140px auto}.origin>img{height:140px;min-height:140px}.origin-copy{padding:22px 7% 25px}.origin h2{font-size:31px}}
+
+/* Further compact the Our Happy Place story */
+.origin{min-height:210px}
+.origin>img{min-height:210px}
+.origin-copy{padding:16px clamp(24px,5vw,64px)}
+.origin-copy .eyebrow{margin-bottom:7px}
+.origin h2{font-size:clamp(28px,3vw,36px);line-height:1.02}
+.origin-copy>p:not(.eyebrow){font-size:10px;line-height:1.45;margin:8px 0 10px;max-width:390px}
+.origin-copy .button{padding:10px 13px}
+@media(max-width:760px){.origin{grid-template-rows:100px auto}.origin>img{height:100px;min-height:100px}.origin-copy{padding:15px 6% 17px}.origin h2{font-size:27px;line-height:1}.origin-copy>p:not(.eyebrow){font-size:10px;line-height:1.4;margin:7px 0 9px}.origin-copy .button{padding:9px 11px;font-size:9px}}
