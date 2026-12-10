@@ -70,3 +70,10 @@
 .product-copy p{margin-top:0}
 @media(max-width:760px){.product-heading{gap:7px;margin-bottom:7px}.product-heading h3{font-size:18px;line-height:1.12}.product-price{padding-top:2px;font-size:14px}}
 @media(max-width:390px){.product-heading h3{font-size:16px}.product-price{font-size:13px}}
+
+/* Bring the collection heading closer to the products */
+.shop-section{padding-top:60px}
+.section-heading{margin-bottom:18px}
+.section-heading h2{font-size:clamp(38px,4vw,54px)}
+.collection-filter{margin-bottom:16px}
+@media(max-width:760px){.shop-section{padding-top:48px}.section-heading{gap:10px;margin-bottom:14px}.section-heading h2{font-size:37px}.collection-filter{margin-bottom:14px}}
