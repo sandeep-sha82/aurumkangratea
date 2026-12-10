@@ -62,3 +62,11 @@
 .origin{height:clamp(340px,35vw,450px);min-height:340px}
 .origin>img{height:100%;min-height:0}
 @media(max-width:760px){.origin{height:min(52vh,390px);min-height:300px;max-height:390px;grid-template-rows:100px minmax(0,1fr)}.origin>img{height:100px;min-height:100px}.origin-copy{min-height:0}}
+
+/* Product name and price hierarchy */
+.product-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-bottom:9px}
+.product-heading h3{flex:1;min-width:0;font-size:clamp(20px,2.15vw,29px);line-height:1.16;margin:0;min-height:0}
+.product-price{flex:none;padding-top:3px;color:var(--orange);font-size:16px;font-weight:700;white-space:nowrap;letter-spacing:-.02em}
+.product-copy p{margin-top:0}
+@media(max-width:760px){.product-heading{gap:7px;margin-bottom:7px}.product-heading h3{font-size:18px;line-height:1.12}.product-price{padding-top:2px;font-size:14px}}
+@media(max-width:390px){.product-heading h3{font-size:16px}.product-price{font-size:13px}}
