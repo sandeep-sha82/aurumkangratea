@@ -97,7 +97,7 @@ function drawVideos(videos){
     video.addEventListener('ended',()=>{if(active.length>1)playVideo((index+1)%active.length)});
     video.play().catch(()=>{});
   }
-  active.forEach((item,index)=>{const button=document.createElement('button');button.type='button';button.textContent=item.title||'Video '+(index+1);button.onclick=()=>playVideo(index);playlist.append(button)});
+  active.forEach((item,index)=>{const button=document.createElement('button');button.type='button';button.setAttribute('aria-label',item.title||'Video '+(index+1));button.title=item.title||'Video '+(index+1);button.onclick=()=>playVideo(index);playlist.append(button)});
   playVideo(0);
 }
 async function renderAdminVideos(host){
